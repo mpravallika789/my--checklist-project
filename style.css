@@ -1,0 +1,95 @@
+/* 🌸 General page styling with background image */
+body {
+  font-family: "Poppins", sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+
+  /* Background image */
+  background-image: url("https://images.unsplash.com/photo-1463043254199-7a3efd782ad1?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1169"); /* put your image file here */
+  background-size: cover; /* cover the entire screen */
+  background-position: center; /* center the image */
+  background-repeat: no-repeat; /* don’t repeat */
+}
+
+/* 🌼 Container box */
+.container {
+  background-color: rgba(255, 255, 255, 0.85); /* slightly transparent */
+  padding: 30px 50px;
+  border-radius: 20px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+/* 🌸 Title */
+h1 {
+  color: #ff80aa;
+  margin-bottom: 25px;
+}
+
+/* 📝 Checklist */
+.checklist {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column; /* stack vertically */
+  gap: 15px; /* space between items */
+}
+
+.checklist li .task {
+  display: flex;
+  align-items: center; /* checkbox and text aligned vertically */
+  gap: 12px; /* space between checkbox and text */
+  font-size: 18px;
+  color: #444;
+  transition: all 0.3s ease; /* smooth animation */
+}
+
+/* ✅ Cute Checkbox styling */
+input[type="checkbox"] {
+  width: 22px; /* bigger box */
+  height: 22px;
+  accent-color: #ff80aa; /* soft pink tick */
+  cursor: pointer;
+  border: 2px solid #ff80aa; /* pink border */
+  border-radius: 5px; /* rounded edges */
+  transition: transform 0.2s;
+}
+
+/* 🎀 Hover effect for checkbox */
+input[type="checkbox"]:hover {
+  transform: scale(1.2); /* grows slightly on hover */
+}
+
+/* Label hover */
+.checklist li label:hover {
+  color: #ff80aa;
+  transition: 0.2s;
+}
+
+/* Strike-through and pop effect when checked */
+input[type="checkbox"]:checked + label {
+  text-decoration: line-through;
+  color: #888;
+  transform: scale(1.05); /* slight pop */
+  animation: fadePop 0.3s ease;
+}
+
+/* 🎀 Keyframes for pop + fade animation */
+@keyframes fadePop {
+  0% {
+    opacity: 0.6;
+    transform: scale(0.95);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.1);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
